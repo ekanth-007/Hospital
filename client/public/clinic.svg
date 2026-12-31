@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" role="img" aria-label="Illustration of a modern clinic building">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9e5df"/><stop offset="1" stop-color="#e2f4eb"/></linearGradient>
+  <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#83c1bd"/><stop offset=".5" stop-color="#438e91"/><stop offset="1" stop-color="#286b75"/></linearGradient>
+  <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#fffef4"/><stop offset="1" stop-color="#dce5d9"/></linearGradient>
+  <pattern id="windows" width="39" height="48" patternUnits="userSpaceOnUse"><rect width="39" height="48" fill="#ecf0e5"/><rect x="5" y="5" width="29" height="34" rx="1" fill="url(#glass)"/><path d="M5 29L34 9v8L5 37z" fill="#c8e9de" opacity=".32"/><path d="M19 5v34" stroke="#d9e8dc" stroke-width="2"/></pattern>
+  <pattern id="grid" width="25" height="40" patternUnits="userSpaceOnUse"><rect width="25" height="40" fill="url(#glass)"/><path d="M0 0h25v40H0z" fill="none" stroke="#c0d8cb" stroke-width="2"/><path d="M0 30L25 7v8L0 38z" fill="#d1ede3" opacity=".18"/></pattern>
+  <g id="tree"><path d="M0 0v-53" stroke="#557665" stroke-width="5"/><path d="M0-23l-15-18M0-31l13-18" stroke="#557665" stroke-width="3"/><ellipse cx="-8" cy="-60" rx="21" ry="31" fill="#78aa82"/><ellipse cx="9" cy="-55" rx="19" ry="26" fill="#589479"/><ellipse cx="-12" cy="-72" rx="13" ry="19" fill="#99bd91"/></g>
+</defs>
+<rect width="760" height="490" fill="url(#sky)"/>
+<circle cx="612" cy="84" r="40" fill="#f4f4cf" opacity=".9"/>
+<g fill="#f2f9ee" opacity=".7"><path d="M39 91c17-17 38-17 52-7 15-17 40-14 53 6 17-2 26 4 30 12H30z"/><path d="M426 56c11-11 27-12 40-4 16-16 34-12 48 4 12 0 21 4 26 10H416z"/></g>
+<path d="M0 346Q80 318 149 340T290 332T440 342T620 321T760 329V490H0z" fill="#a9cba4"/>
+<path d="M0 398Q190 377 363 389T760 371V490H0z" fill="#86b397"/>
+<path d="M0 447L356 383 760 411V490H0z" fill="#d1d9c5"/>
+<path d="M146 490l238-103 82 6-110 97z" fill="#eef0df"/>
+<path d="M0 470l211-43M410 457l350 25" stroke="#b6c6b5" stroke-width="2"/>
+<!-- Building wings -->
+<path d="M60 216l205-26 0 188-205 25z" fill="#d6dfd1"/>
+<path d="M60 221l205-26v176L60 396z" fill="url(#windows)"/>
+<path d="M54 207l214-28 11 12-216 30z" fill="#f8f8e9"/>
+<path d="M463 181l218 23v186l-218-17z" fill="url(#wall)"/>
+<path d="M467 193l210 22v166l-210-17z" fill="url(#windows)"/>
+<path d="M456 173l229 22 9 13-228-21z" fill="#f6f7e9"/>
+<path d="M681 208l27-15v179l-27 18z" fill="#aebfb1"/>
+<!-- Main clinic tower -->
+<path d="M235 128l211-25 0 273-211 24z" fill="url(#wall)"/>
+<path d="M446 103l46 20v251l-46 2z" fill="#b3c6ba"/>
+<path d="M249 148l183-22v222l-183 23z" fill="url(#grid)"/>
+<path d="M249 194l183-22v6l-183 22zm0 52l183-21v7l-183 21zm0 52l183-22v7l-183 22z" fill="#e9eee0"/>
+<path d="M229 119l218-27 52 22-220 27z" fill="#faf9ec"/>
+<path d="M229 119v12l216-25 1-14z" fill="#e4e8d9"/>
+<path d="M446 92l53 22v12l-53-20z" fill="#c4d3c3"/>
+<!-- Sign and entrance -->
+<path d="M266 134l145-17v25l-145 17z" fill="#e9efe2"/>
+<g transform="translate(276 137) skewY(-7)"><path d="M0 5h7V0h6v5h7v6h-7v7H7v-7H0z" fill="#218779"/><text x="27" y="13" font-family="Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="1" fill="#32756d">CLINIC</text></g>
+<path d="M283 313l117-14v80l-117 14z" fill="#367c7d" stroke="#dce6d9" stroke-width="5"/>
+<path d="M321 312v75m38-80v74" stroke="#c0d8ca" stroke-width="4"/>
+<path d="M264 310l139-19 40 12-145 20z" fill="#f9f9e9"/>
+<path d="M298 323l145-20v9l-145 20z" fill="#cbd8c7"/>
+<path d="M267 317v75m165-78v66" stroke="#e4ead8" stroke-width="6"/>
+<path d="M274 397l135-18 38 9-143 20z" fill="#b9c8b6"/>
+<!-- Landscaping -->
+<use href="#tree" transform="translate(43 408) scale(1.05)"/>
+<use href="#tree" transform="translate(91 415) scale(.72)"/>
+<use href="#tree" transform="translate(703 397) scale(1.15)"/>
+<use href="#tree" transform="translate(649 411) scale(.78)"/>
+<g fill="#63967c"><ellipse cx="151" cy="401" rx="32" ry="9"/><ellipse cx="197" cy="396" rx="27" ry="8"/><ellipse cx="514" cy="389" rx="29" ry="9"/><ellipse cx="560" cy="395" rx="31" ry="9"/></g>
+<g fill="#89b291"><circle cx="138" cy="397" r="9"/><circle cx="151" cy="394" r="11"/><circle cx="168" cy="397" r="9"/><circle cx="508" cy="385" r="10"/><circle cx="526" cy="385" r="9"/><circle cx="554" cy="391" r="10"/></g>
+<g stroke="#618473" stroke-width="2" fill="none"><path d="M540 106q7-7 14 0 7-7 14 0"/><path d="M568 122q5-5 10 0 5-5 10 0"/></g>
+</svg>

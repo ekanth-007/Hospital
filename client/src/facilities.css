@@ -1,0 +1,11 @@
+.facilities-section { background: #f6f9f6; border-block: 1px solid var(--line); }
+.facilities-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 15px; }
+.facility-card { background: white; border: 1px solid var(--line); border-radius: 15px; padding: 19px; }
+.facility-icon { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 12px; margin-bottom: 14px; }
+.facility-tone-0 { background: #e1f1e8; color: #176e61; }
+.facility-tone-1 { background: #e6eff4; color: #406b83; }
+.facility-tone-2 { background: #f5eadb; color: #86623a; }
+.facility-card h3 { font-size: 1.08rem; margin-bottom: 7px; }
+.facility-card p { font-size: .88rem; }
+@media (max-width: 1000px) { .facilities-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 540px) { .facilities-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; } .facility-card { padding: 13px; } }

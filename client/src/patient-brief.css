@@ -1,0 +1,5 @@
+.patient-summary { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.patient-summary p { margin-block: 3px; }
+.patient-brief summary { cursor: pointer; font-weight: 650; color: var(--teal); padding-block: 10px; }
+.reported-details { white-space: pre-wrap; overflow-wrap: anywhere; }
+.inline-check { display: flex; align-items: center; gap: 9px; }

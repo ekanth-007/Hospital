@@ -1,0 +1,50 @@
+.skip-link { position: fixed; left: 12px; top: -100px; z-index: 10; padding: 10px 16px; border-radius: 8px; color: white; background: var(--teal-dark); }
+.skip-link:focus { top: 12px; }
+.site-header .nav > a, .site-header .login-link { display: inline-flex; align-items: center; min-height: 44px; }
+.site-header .nav > a.active::after { bottom: 4px; }
+.site-header .menu-toggle { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; border-radius: 9px; }
+.site-header .nav-actions .button, .site-header .nav-actions .icon-button { min-height: 44px; }
+.hero h1, .page-title h1, .doctor-card h3, .department-card h3 { overflow-wrap: anywhere; }
+.hero-actions .button, .cta .button, .booking-container .button { min-height: 46px; }
+.hero-art { min-width: 0; }
+.three-grid > * { min-width: 0; }
+.department-card, .doctor-card { height: 100%; }
+.department-card { display: flex; flex-direction: column; align-items: start; }
+.department-card .card-link { margin-top: auto; padding-top: 16px; }
+.doctor-card { display: flex; flex-direction: column; }
+.doctor-card-head { align-items: center; min-width: 0; }
+.doctor-card-head > div { min-width: 0; }
+.doctor-card-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 16px; }
+.doctor-card-actions .card-link, .doctor-card-actions .button { margin: 0; min-height: 42px; }
+.doctor-card-actions .button { padding: 8px 12px; }
+.public-empty { display: grid; justify-items: start; gap: 10px; padding: 20px; background: var(--soft); border: 1px solid var(--line); border-radius: 12px; }
+.split > *, .filters > * { min-width: 0; }
+.profile-hero > div { min-width: 0; }
+.profile-hero .button { margin-top: 10px; }
+.calendar-hint .calendar-next { display: inline-flex; align-items: center; margin: 12px 10px 12px 0; }
+.calendar-hint .text-link { display: inline-flex; }
+.site-header a:focus-visible, .hero a:focus-visible, .doctor-card a:focus-visible, .department-card:focus-visible { outline-offset: 3px; }
+@media (max-width: 800px) {
+  .site-header .nav { max-height: calc(100dvh - 70px); overflow-y: auto; box-shadow: 0 10px 20px #173d3715; }
+  .site-header .nav > a { padding: 8px 10px; border-radius: 8px; }
+  .site-header .nav > a.active { background: var(--soft); }
+  .site-header .nav-actions { align-items: stretch; gap: 8px; }
+  .hero-art { width: 100%; }
+  .split { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 540px) {
+  .hero h1 { font-size: clamp(2.3rem, 10vw, 3.25rem); }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .button, .cta .button { width: 100%; }
+  .doctor-card-actions { align-items: stretch; }
+  .doctor-card-actions .button { flex: 1; }
+  .filters { align-items: stretch; }
+  .filters label { flex-basis: 100%; min-width: 0; }
+  .booking-container .panel { padding: 14px; }
+  .time-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .section-heading { align-items: start; }
+  .page-title { padding-block: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

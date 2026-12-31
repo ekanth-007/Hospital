@@ -1,0 +1,12 @@
+.enquiry-inbox { display: grid; gap: 14px; }
+.enquiry-heading { display: flex; align-items: start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.enquiry-inbox h2 { font-size: 1.6rem; }
+.enquiry-item { background: #fff; border: 1px solid #dbe5e2; border-radius: 15px; padding: clamp(16px,2vw,24px); display: grid; gap: 12px; }
+.enquiry-item h3 { font-size: 1.1rem; }
+.enquiry-item small { color: var(--muted); }
+.enquiry-message { white-space: pre-wrap; overflow-wrap: anywhere; background: #f5f8f6; border-radius: 9px; padding: 12px; }
+.enquiry-item > .button { justify-self: start; }
+.enquiry-status { font-size: .75rem; font-weight: 700; padding: 5px 10px; border-radius: 20px; background: #edf2ef; color: #435b52; }
+.enquiry-status.new { background: #fff0d6; color: #85580f; }
+.enquiry-status.approved { background: #e4effb; color: #285f98; }
+.enquiry-status.replied { background: #dff2e9; color: #176c53; }

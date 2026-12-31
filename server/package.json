@@ -1,0 +1,32 @@
+{
+  "name": "hospital-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:check": "node src/db-check.js",
+    "migrate:encrypt": "node src/migrate-encrypt.js",
+    "test": "vitest run",
+    "lint": "eslint src test"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "luxon": "^3.6.0",
+    "mongoose": "^8.24.15",
+    "nodemailer": "^11.4.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "eslint": "^9.29.0",
+    "supertest": "^7.1.0",
+    "vitest": "^3.2.0"
+  }
+}

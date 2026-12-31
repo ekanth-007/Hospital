@@ -1,0 +1,15 @@
+.people-directory { background: #fff; border: 1px solid #dbe5e2; border-radius: 16px; padding: clamp(16px,2vw,24px); min-width: 0; }
+.people-heading h2 { font-size: 1.5rem; }
+.people-heading p { font-size: .85rem; margin-top: 4px; }
+.people-search { display: flex; align-items: center; gap: 9px; border: 1px solid #cdded6; border-radius: 9px; padding: 0 12px; color: #527268; margin: 16px 0; max-width: 420px; }
+.people-search input { border: 0; background: transparent; width: 100%; min-width: 0; padding: 10px 0; color: var(--ink); }
+.people-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill,minmax(min(210px,100%),1fr)); gap: 10px; }
+.people-list button, .people-entry { width: 100%; height: 100%; min-height: 62px; display: flex; align-items: center; gap: 10px; text-align: left; background: #f8faf9; border: 1px solid #e0eae4; border-radius: 10px; padding: 12px; color: var(--ink); }
+.people-list button > span:nth-child(2) { flex: 1; min-width: 0; }
+.people-chevron { margin-left: auto; color: #54756a; }
+.people-list button:hover, .people-list button.selected { background: #e1f1e8; border-color: #8ebba8; }
+.people-avatar { display: grid; place-items: center; width: 35px; height: 35px; border-radius: 50%; background: #e0eee7; color: #23735d; flex-shrink: 0; }
+.people-list strong, .people-list small { display: block; overflow-wrap: anywhere; }
+.people-list strong { font-size: .9rem; }.people-list small, .people-empty { color: var(--muted); font-size: .8rem; margin-top: 3px; }
+.directory-register { margin-top: 16px; }
+.directory-register > summary { cursor: pointer; color: var(--teal); font-weight: 650; padding: 10px 0; }

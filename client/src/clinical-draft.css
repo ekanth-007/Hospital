@@ -1,0 +1,10 @@
+.clinical-draft { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; display: grid; gap: 12px; }
+.clinical-draft summary { cursor: pointer; color: var(--teal); font-weight: 700; padding: 8px 0; }
+.clinical-draft > p { font-size: .85rem; }
+.clinical-draft form, .report-draft { margin-top: 14px; padding: 15px; background: var(--soft); border-radius: 12px; }
+.medicine-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.medicine-row .button { justify-self: start; }
+.report-draft { display: grid; gap: 10px; }
+.report-draft img { max-width: 100%; max-height: 420px; object-fit: contain; }
+.report-draft iframe { width: 100%; height: 420px; border: 1px solid var(--line); border-radius: 8px; }
+@media (max-width: 540px) { .medicine-row { grid-template-columns: 1fr; } }
